@@ -1,0 +1,107 @@
+{
+    "product": [
+        {
+            "pid": "sofaMax203",
+            "name": "Nordic Comfort 3-Seater Sofa",
+            "description": "A minimalist fabric sofa designed for comfort and durability.",
+            "details": "The Nordic Comfort 3-Seater Sofa features clean Scandinavian lines, durable woven upholstery, and solid oak wooden legs. Perfect for living rooms looking for a balance between minimalism and cozy comfort.",
+            "imagepath": "./images/Nordic Comfort 3-Seater Sofa.jpeg",
+            "price": 899.0,
+            "category": "furniture",
+            "subcategory": "sofas",
+            "availability": "In Stock",
+            "specifications": {
+                "Dimensions": "210 cm (W) x 85 cm (D) x 80 cm (H)",
+                "Material": "100% Polyester Upholstery, Oak Frame",
+                "Color": "Light Charcoal Grey"
+            }
+        },
+        {
+            "pid": "sofaLounge101",
+            "name": "Velvet Corner Lounge Sofa",
+            "description": "Spacious L-shaped velvet sofa with soft cushioning.",
+            "details": "The Velvet Corner Lounge Sofa is an L-shaped sofa upholstered in soft velvet with deep, tufted seat cushions. It gives a living room a warm, inviting corner to relax in.",
+            "imagepath": "./images/Velvet Corner Lounge Sofa.jpeg",
+            "price": 1199.0,
+            "category": "furniture",
+            "subcategory": "sofas",
+            "availability": "In Stock",
+            "specifications": {
+                "Material": "Velvet Upholstery",
+                "Color": "Emerald Green"
+            }
+        },
+        {
+            "pid": "sofaBed201",
+            "name": "1 Seat Sofa Bed",
+            "description": "Compact single sofa that folds out into a bed.",
+            "details": "A compact one-seat sofa that folds out into a bed for overnight guests. Replace this text with the real product description.",
+            "imagepath": "./images/1 Seat Sofa Bed.jpeg",
+            "price": 229.5,
+            "category": "furniture",
+            "subcategory": "sofas",
+            "availability": "In Stock",
+            "specifications": {}
+        },
+        {
+            "pid": "storageDrawer301",
+            "name": "3 Tier Drawer Unit",
+            "description": "Slim three-drawer unit for small items and everyday clutter.",
+            "details": "A slim three-tier drawer unit that fits into narrow spaces. Replace this text with the real product description.",
+            "imagepath": "./images/3 Tier Drawer Unit.jpeg",
+            "price": 39.9,
+            "category": "furniture",
+            "subcategory": "storage",
+            "availability": "In Stock",
+            "specifications": {}
+        },
+        {
+            "pid": "tvStand501",
+            "name": "Modern Oak TV Stand",
+            "description": "Contemporary TV stand with open shelves and storage.",
+            "details": "The Modern Oak TV Stand offers space for televisions, media devices and accessories. Its natural finish complements modern living rooms.",
+            "imagepath": "./images/Modern Oak TV Stand.jpeg",
+            "price": 229.0,
+            "category": "furniture",
+            "subcategory": "tv-stands",
+            "availability": "In Stock",
+            "specifications": {
+                "Dimensions": "160 cm (W) x 40 cm (D) x 50 cm (H)",
+                "Material": "Engineered Wood",
+                "Color": "Oak and White"
+            }
+        },
+        {
+            "pid": "shelfIndustrial601",
+            "name": "Industrial Bookshelf Unit",
+            "description": "Open bookshelf with a modern industrial appearance.",
+            "details": "The Industrial Bookshelf Unit combines metal framing with wooden shelves. It offers practical storage for books, plants and decorative objects.",
+            "imagepath": "./images/Industrial Bookshelf Unit.jpeg",
+            "price": 189.0,
+            "category": "furniture",
+            "subcategory": "shelves",
+            "availability": "In Stock",
+            "specifications": {
+                "Dimensions": "80 cm (W) x 35 cm (D) x 180 cm (H)",
+                "Material": "Metal, Engineered Wood",
+                "Color": "Black and Brown"
+            }
+        },
+        {
+            "pid": "deskOffice701",
+            "name": "Minimalist Office Desk",
+            "description": "Simple and functional desk for home office use.",
+            "details": "The Minimalist Office Desk provides a spacious working surface and a clean design. It is suitable for studying, working and everyday computer use.",
+            "imagepath": "./images/Minimalist Office Desk.jpeg",
+            "price": 159.0,
+            "category": "furniture",
+            "subcategory": "desks",
+            "availability": "In Stock",
+            "specifications": {
+                "Dimensions": "120 cm (W) x 60 cm (D) x 75 cm (H)",
+                "Material": "Engineered Wood, Metal",
+                "Color": "White and Black"
+            }
+        }
+    ]
+}

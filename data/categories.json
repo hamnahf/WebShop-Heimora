@@ -1,0 +1,53 @@
+{
+    "category": [
+        {
+            "id": "furniture",
+            "name": "Furniture",
+            "intro": "Browse our selection of modern and functional furniture.",
+            "subcategory": [
+                {
+                    "id": "sofas",
+                    "name": "Sofas",
+                    "intro": "Browse our selection of comfortable and stylish sofas."
+                },
+                {
+                    "id": "storage",
+                    "name": "Storage",
+                    "intro": "Smart storage solutions to keep your home tidy."
+                },
+                {
+                    "id": "tv-stands",
+                    "name": "TV stands",
+                    "intro": "TV stands and media units for your living room."
+                },
+                {
+                    "id": "shelves",
+                    "name": "Shelves",
+                    "intro": "Bookshelves and open shelving for books, plants and decoration."
+                },
+                {
+                    "id": "desks",
+                    "name": "Desks",
+                    "intro": "Desks and workspaces for studying and working from home."
+                }
+            ]
+        },
+        {
+            "id": "decor",
+            "name": "Home decor",
+            "intro": "Lighting and textiles that make a space feel like home.",
+            "subcategory": [
+                {
+                    "id": "lighting",
+                    "name": "Lighting",
+                    "intro": "Lamps and lights for every corner of your home."
+                },
+                {
+                    "id": "textiles",
+                    "name": "Textiles",
+                    "intro": "Cushions, throws and rugs for extra comfort."
+                }
+            ]
+        }
+    ]
+}

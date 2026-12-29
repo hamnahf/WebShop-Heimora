@@ -1,0 +1,77 @@
+/* task4.css - extras for the price calculator page.
+   Base look (header, nav, cards, inputs, footer, dark mode) comes from mystyle.css. */
+
+.calc-fields {
+    max-width: 420px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.calc-fields p {
+    text-align: left;
+    margin: 0 0 14px;
+}
+
+.function-note {
+    text-align: center;
+    color: var(--gray-text);
+    font-size: 10.5pt;
+    margin-top: 0;
+}
+
+select {
+    width: 100%;
+    box-sizing: border-box;
+    font-family: "DM Sans", Verdana, Geneva, sans-serif;
+    font-size: 11.5pt;
+    color: var(--charcoal);
+    background-color: #ffffff;
+    border: 1.5px solid var(--gray-soft);
+    border-radius: 6px;
+    padding: 10px 12px;
+}
+
+.calc-button {
+    width: 100%;
+    font-family: "DM Sans", Verdana, Geneva, sans-serif;
+    font-size: 12pt;
+    font-weight: 700;
+    color: var(--cream);
+    background-color: var(--terracotta);
+    border: 1.5px solid var(--terracotta);
+    border-radius: 6px;
+    padding: 10px 16px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.calc-button:hover {
+    background-color: var(--terra-dark);
+    border-color: var(--terra-dark);
+}
+
+.result {
+    line-height: 1.7;
+}
+
+.result.ok    { color: #2e7d32; }
+.result.error { color: #c62828; }
+
+section table {
+    width: 100%;
+    margin-top: 12px;
+}
+
+/* dark mode (toggle comes from script.js) */
+body.dark-mode select {
+    color: #f5f1eb;
+    background-color: #161514;
+    border-color: #4f4b46;
+}
+
+body.dark-mode .result.ok    { color: #81c784; }
+body.dark-mode .result.error { color: #ef9a9a; }
+
+body.dark-mode .function-note {
+    color: #b9b4ab;
+}

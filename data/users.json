@@ -1,0 +1,27 @@
+{
+    "user": [
+        {
+            "username": "Admin",
+            "password_hash": "$2y$12$5EcbiIntTAlQmADURJ4kAOEZ388YpAm3e8KMuoQRoqYtCEnFGL.FW",
+            "created": "2026-12-19 21:23:57",
+            "role": "admin",
+            "saved": {
+                "cart": [],
+                "wishlist": [],
+                "recently_viewed": []
+            }
+        },
+        {
+            "username": "Customer1",
+            "password_hash": "$2y$12$fWiJvQqohl4/l.3ngJbjOeQHU354drN6N3SK3MHJsnnlkGOsXzDn2",
+            "created": "2026-12-22 10:17:29",
+            "saved": {
+                "cart": {
+                    "sofaMax203": 1
+                },
+                "wishlist": [],
+                "recently_viewed": []
+            }
+        }
+    ]
+}

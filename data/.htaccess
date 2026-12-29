@@ -1,0 +1,2 @@
+# the JSON files contain password hashes and orders: never serve them directly (Apache)
+Require all denied

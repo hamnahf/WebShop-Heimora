@@ -1,0 +1,1217 @@
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=EB+Garamond:wght@500;700&display=swap");
+
+/* colors from our presentation */
+:root {
+    --charcoal:   #2a2927;
+    --cream:      #f5f1eb;
+    --sand:       #e8e0d4;
+    --terracotta: #a2492e;
+    --terra-dark: #7d3622;
+    --gray-soft:  #d4d1cb;
+    --gray-text:  #6b6863;
+}
+
+html {
+    background-color: var(--cream);
+}
+
+/* Task 1 (Sheet 2) */
+
+body {
+    font-family: "DM Sans", Verdana, Geneva, sans-serif;
+    font-size: 12pt;
+    line-height: 1.6;
+    color: var(--charcoal);
+    background-color: var(--cream);
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 0 24px 40px;
+    text-align: center;
+}
+
+h1, h2, h3, h4 {
+    font-family: "EB Garamond", Georgia, "Times New Roman", serif;
+    font-weight: 700;
+    color: var(--charcoal);
+    margin-top: 1em;
+    margin-bottom: 0.4em;
+    line-height: 1.2;
+}
+
+h1 { font-size: 36pt; margin-bottom: 0; }
+h2 { font-size: 24pt; }
+h3 { font-size: 18pt; }
+h4 { font-size: 14pt; }
+
+header {
+    padding-top: 24px;
+}
+
+header p {
+    color: var(--gray-text);
+    font-style: italic;
+    text-align: center;
+    margin-top: 0;
+}
+
+nav {
+    background-color: var(--sand);
+    border-radius: 8px;
+    padding: 10px 16px;
+    margin: 12px 0 24px;
+}
+
+/* the sheet says "justify" and "right", we used justify */
+
+p {
+    text-align: justify;
+}
+
+section {
+    background-color: #fbf9f5;
+    border: 1px solid var(--sand);
+    border-radius: 10px;
+    padding: 4px 24px 16px;
+    margin: 16px auto;
+}
+
+table {
+    margin: 0 auto;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: lightgray;
+    font-weight: 700;
+}
+
+th, td {
+    padding: 6px 12px;
+    border: 1px solid var(--gray-soft);
+}
+
+/* links */
+a {
+    color: var(--terracotta);
+    text-decoration: underline;
+}
+
+a:visited {
+    color: var(--terra-dark);
+}
+
+nav a {
+    color: var(--charcoal);
+    font-weight: 700;
+    text-decoration: none;
+    padding: 2px 8px;
+    border-radius: 4px;
+}
+
+nav a:visited {
+    color: var(--charcoal);
+}
+
+footer a {
+    color: var(--gray-text);
+    font-size: 10pt;
+}
+
+/* links on hover */
+a:hover {
+    color: var(--cream);
+    background-color: var(--terracotta);
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: var(--cream);
+    background-color: var(--charcoal);
+}
+
+footer a:hover {
+    color: var(--cream);
+    background-color: var(--gray-text);
+}
+
+a:active {
+    color: var(--cream);
+    background-color: var(--terra-dark);
+}
+
+footer {
+    margin-top: 40px;
+    padding-top: 12px;
+    border-top: 1px solid var(--gray-soft);
+}
+
+footer p {
+    text-align: center;
+    font-size: 10pt;
+    color: var(--gray-text);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+ul, dl {
+    list-style-position: inside;
+    padding-left: 0;
+}
+
+dt {
+    font-weight: 700;
+}
+
+dd {
+    margin-left: 0;
+}
+
+/* Task 2 (Sheet 2): forms */
+
+form {
+    max-width: 420px;
+    margin: 20px auto;
+    padding: 20px 24px;
+    background-color: var(--cream);
+    border: 1px solid var(--sand);
+    border-radius: 8px;
+}
+
+/* left aligned so the form is not justified */
+form p {
+    text-align: left;
+    margin: 0 0 16px 0;
+}
+
+form p:last-child {
+    margin-bottom: 0;
+}
+
+label {
+    display: inline-block;
+    font-family: "DM Sans", Verdana, Geneva, sans-serif;
+    font-size: 10.5pt;
+    font-weight: 700;
+    color: var(--charcoal);
+    margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="number"],
+input[type="email"] {
+    width: 100%;
+    box-sizing: border-box;
+    font-family: "DM Sans", Verdana, Geneva, sans-serif;
+    font-size: 11.5pt;
+    color: var(--charcoal);
+    background-color: #ffffff;
+    border: 1.5px solid var(--gray-soft);
+    border-radius: 6px;
+    padding: 10px 12px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+input[type="text"]:focus,
+input[type="password"]:focus,
+input[type="number"]:focus,
+input[type="email"]:focus {
+    outline: none;
+    border-color: var(--terracotta);
+    box-shadow: 0 0 0 3px rgba(162, 73, 46, 0.15);
+}
+
+button[type="submit"] {
+    width: 100%;
+    font-family: "DM Sans", Verdana, Geneva, sans-serif;
+    font-size: 12pt;
+    font-weight: 700;
+    color: var(--cream);
+    background-color: var(--terracotta);
+    border: 1.5px solid var(--terracotta);
+    border-radius: 6px;
+    padding: 10px 16px;
+    margin-top: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+button[type="submit"]:hover {
+    background-color: var(--terra-dark);
+    border-color: var(--terra-dark);
+}
+
+/* cancel / create new account buttons */
+button[formnovalidate] {
+    background-color: transparent;
+    color: var(--charcoal);
+    border: 1.5px solid var(--gray-soft);
+}
+
+button[formnovalidate]:hover {
+    background-color: var(--sand);
+    border-color: var(--charcoal);
+    color: var(--charcoal);
+}
+
+/* Task 3 (Sheet 2): freestyle */
+
+/* header picture with a dark layer on top (change the file name if needed) */
+header {
+    background-image: linear-gradient(rgba(42, 41, 39, 0.65), rgba(42, 41, 39, 0.65)),
+                      url("images/Nordic Comfort 3-Seater Sofa.jpeg");
+    background-size: cover;
+    background-position: center;
+    border-radius: 12px;
+    margin-top: 24px;
+    padding: 36px 20px 20px;
+}
+
+header h1 {
+    color: var(--cream);
+    margin-top: 0;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: var(--sand);
+}
+
+nav {
+    color: var(--charcoal);
+    margin: 16px 0 0;
+}
+
+h2 {
+    display: inline-block;
+    border-bottom: 3px solid var(--terracotta);
+    padding-bottom: 4px;
+}
+
+ul {
+    list-style: none;
+}
+
+li {
+    margin-bottom: 6px;
+}
+
+/* product cards */
+article {
+    background-color: var(--cream);
+    border: 1px solid var(--gray-soft);
+    border-radius: 10px;
+    padding: 16px;
+    margin-bottom: 16px;
+}
+
+img {
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+dt {
+    color: var(--terracotta);
+    font-size: 10pt;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+dd {
+    margin-bottom: 8px;
+}
+
+footer {
+    background-color: var(--charcoal);
+    border-top: none;
+    border-radius: 12px;
+    padding: 12px;
+}
+
+footer p {
+    color: var(--sand);
+}
+
+/* =========================================================
+   Exercise Sheet 3 - Task 1: Form Validation Visualization
+   ========================================================= */
+input.input-error {
+    border: 2px solid #c62828 !important;
+    background-color: #ffebee !important;
+    color: #2a2927 !important;
+}
+
+input.input-valid {
+    border: 2px solid #2e7d32 !important;
+    background-color: #e8f5e9 !important;
+    color: #2a2927 !important;
+}
+
+.validation-msg {
+    display: block;
+    font-size: 9.5pt;
+    margin-top: 5px;
+    font-weight: 500;
+}
+
+.msg-error {
+    color: #c62828;
+}
+
+.msg-valid {
+    color: #2e7d32;
+}
+
+/* =========================================================
+   Exercise Sheet 3 - Task 2: Style Control Buttons
+   ========================================================= */
+.style-controls {
+    margin-top: 14px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.style-controls button {
+    font-family: "DM Sans", Verdana, Geneva, sans-serif;
+    font-size: 10pt;
+    font-weight: 700;
+    padding: 6px 14px;
+    border-radius: 6px;
+    border: 1.5px solid var(--sand);
+    background-color: var(--charcoal);
+    color: var(--cream);
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.style-controls button:hover {
+    background-color: var(--terracotta);
+    border-color: var(--cream);
+}
+
+/* =========================================================
+   Exercise Sheet 3 - Task 2: Dark Mode Styles
+   ========================================================= */
+html:has(body.dark-mode),
+body.dark-mode {
+    background-color: #161514;
+    color: #f5f1eb;
+}
+
+body.dark-mode h1,
+body.dark-mode h2,
+body.dark-mode h3,
+body.dark-mode h4 {
+    color: #f5f1eb;
+}
+
+body.dark-mode section,
+body.dark-mode form,
+body.dark-mode article {
+    background-color: #242220;
+    border-color: #3d3a36;
+    color: #f5f1eb;
+}
+
+body.dark-mode nav {
+    background-color: #2d2a27;
+}
+
+body.dark-mode nav a,
+body.dark-mode nav a:visited {
+    color: #f5f1eb;
+}
+
+body.dark-mode nav a:hover {
+    background-color: #e07a5f;
+    color: #161514;
+}
+
+body.dark-mode a {
+    color: #e07a5f;
+}
+
+body.dark-mode a:visited {
+    color: #f2a68d;
+}
+
+body.dark-mode label {
+    color: #f5f1eb;
+}
+
+body.dark-mode input[type="text"],
+body.dark-mode input[type="password"],
+body.dark-mode input[type="number"],
+body.dark-mode input[type="email"] {
+    background-color: #161514;
+    color: #f5f1eb;
+    border-color: #4f4b46;
+}
+
+body.dark-mode button[formnovalidate] {
+    color: #f5f1eb;
+    border-color: #5c5751;
+}
+
+body.dark-mode button[formnovalidate]:hover {
+    background-color: #3d3a36;
+    color: #f5f1eb;
+}
+
+body.dark-mode th {
+    background-color: #33302d;
+    color: #f5f1eb;
+}
+
+body.dark-mode th,
+body.dark-mode td {
+    border-color: #4f4b46;
+}
+
+body.dark-mode .msg-error {
+    color: #ff8a80;
+}
+
+body.dark-mode .msg-valid {
+    color: #81c784;
+}
+
+/* =========================================================
+   Exercise Sheet 3 - Task 2: Vertical Layout (Smartphone Format)
+   ========================================================= */
+body.vertical-layout {
+    max-width: 390px;
+    padding: 0 12px 24px;
+    font-size: 11pt;
+}
+
+body.vertical-layout h1 {
+    font-size: 26pt;
+}
+
+body.vertical-layout h2 {
+    font-size: 18pt;
+}
+
+body.vertical-layout nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 10px;
+    font-size: 0;
+}
+
+body.vertical-layout nav a {
+    display: block;
+    font-size: 11pt;
+    padding: 8px;
+    background-color: rgba(255, 255, 255, 0.45);
+}
+
+body.vertical-layout.dark-mode nav a {
+    background-color: rgba(255, 255, 255, 0.08);
+}
+
+body.vertical-layout section,
+body.vertical-layout form,
+body.vertical-layout article {
+    padding: 12px;
+}
+
+body.vertical-layout .style-controls {
+    flex-direction: column;
+}
+
+/* Task 3 (JavaScript): collection list */
+
+.add-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px 12px;
+    text-align: left;
+}
+
+.add-row label {
+    margin-bottom: 0;
+}
+
+.add-row input[type="number"],
+.list-quantity {
+    width: 5em;
+    text-align: center;
+}
+
+.add-button,
+.remove-button,
+.clear-button {
+    font-family: "DM Sans", Verdana, Geneva, sans-serif;
+    font-size: 11pt;
+    font-weight: 700;
+    color: var(--cream);
+    background-color: var(--terracotta);
+    border: 1.5px solid var(--terracotta);
+    border-radius: 6px;
+    padding: 8px 14px;
+    cursor: pointer;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.add-button:hover,
+.remove-button:hover,
+.clear-button:hover {
+    background-color: var(--terra-dark);
+    border-color: var(--terra-dark);
+}
+
+.remove-button {
+    font-size: 10pt;
+    padding: 4px 10px;
+}
+
+.clear-button {
+    background-color: transparent;
+    color: var(--charcoal);
+    border-color: var(--gray-soft);
+}
+
+.clear-button:hover {
+    background-color: var(--sand);
+    border-color: var(--charcoal);
+}
+
+.add-message {
+    min-height: 1.6em;
+    margin: 0 0 4px;
+    text-align: center;
+    font-size: 10.5pt;
+}
+
+.add-ok    { color: #2e7d32; }
+.add-error { color: #c62828; }
+
+#collection-section table {
+    width: 100%;
+}
+
+.collection-summary {
+    text-align: right;
+    font-weight: 700;
+}
+
+
+/* Task 3: collection list in dark mode and vertical layout */
+body.dark-mode .clear-button {
+    color: #f5f1eb;
+    border-color: #5c5751;
+}
+
+body.dark-mode .clear-button:hover {
+    background-color: #3d3a36;
+    border-color: #f5f1eb;
+}
+
+body.dark-mode .add-ok {
+    color: #81c784;
+}
+
+body.dark-mode .add-error {
+    color: #ff8a80;
+}
+
+body.vertical-layout #collection-section table {
+    font-size: 10pt;
+}
+
+body.vertical-layout #collection-section th,
+body.vertical-layout #collection-section td {
+    padding: 4px 6px;
+}
+
+/* =========================================================
+   Exercise Sheet 4: PHP pages (category.php, product.php)
+   ========================================================= */
+.error-message {
+    color: #c62828;
+    background-color: #ffebee;
+    border: 1px solid #e0b4b4;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.compare-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+    align-items: start;
+}
+
+.compare-grid article {
+    margin-bottom: 0;
+}
+
+@media (max-width: 700px) {
+    .compare-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+body.vertical-layout .compare-grid {
+    grid-template-columns: 1fr;
+}
+
+body.dark-mode .error-message {
+    color: #ff8a80;
+    background-color: #3a1d1d;
+    border-color: #6b3a3a;
+}
+
+/* =========================================================
+   Exercise Sheet 5: shopping cart, login state
+   ========================================================= */
+header {
+    position: relative;
+}
+
+/* top-right corner of the header: login state + cart symbol */
+.header-tools {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: var(--cream);
+    font-size: 10.5pt;
+}
+
+.header-user {
+    color: var(--sand);
+}
+
+a.cart-link,
+a.cart-link:visited {
+    position: relative;
+    display: inline-flex;
+    color: var(--cream);
+    padding: 4px;
+    border-radius: 8px;
+}
+
+a.cart-link:hover,
+a.cart-link:focus-visible {
+    background-color: rgba(245, 241, 235, 0.2);
+}
+
+a.cart-filled,
+a.cart-filled:visited {
+    color: #f0b79f;
+}
+
+.cart-count {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    min-width: 20px;
+    height: 20px;
+    padding: 0 5px;
+    box-sizing: border-box;
+    border-radius: 10px;
+    background-color: var(--terracotta);
+    color: var(--cream);
+    font-size: 9.5pt;
+    font-weight: 700;
+    line-height: 20px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .header-tools {
+        position: static;
+        justify-content: center;
+        margin-bottom: 8px;
+    }
+}
+
+body.vertical-layout .header-tools {
+    position: static;
+    justify-content: center;
+    margin-bottom: 8px;
+}
+
+/* add-to-cart form in product cards and product details */
+.cart-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 8px 12px;
+    margin: 8px 0;
+}
+
+.cart-form input[type="number"] {
+    width: 5em;
+    text-align: center;
+}
+
+.cart-button,
+a.button-link,
+a.button-link:visited {
+    display: inline-block;
+    font-family: "DM Sans", Verdana, Geneva, sans-serif;
+    font-size: 11pt;
+    font-weight: 700;
+    color: var(--cream);
+    background-color: var(--terracotta);
+    border: 1.5px solid var(--terracotta);
+    border-radius: 6px;
+    padding: 8px 14px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.cart-button:hover,
+a.button-link:hover {
+    background-color: var(--terra-dark);
+    border-color: var(--terra-dark);
+}
+
+a.button-secondary,
+a.button-secondary:visited {
+    background-color: transparent;
+    color: var(--charcoal);
+    border-color: var(--gray-soft);
+}
+
+a.button-secondary:hover {
+    background-color: var(--sand);
+    border-color: var(--charcoal);
+    color: var(--charcoal);
+}
+
+/* cart page */
+.cart-table {
+    width: 100%;
+}
+
+.cart-table td,
+.cart-table th {
+    vertical-align: middle;
+}
+
+.cart-product {
+    text-align: left;
+}
+
+.cart-product img {
+    vertical-align: middle;
+    margin-right: 8px;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+.cart-table tfoot th,
+.cart-table tfoot td {
+    text-align: right;
+}
+
+.cart-grand-total th,
+.cart-grand-total td {
+    font-size: 13pt;
+    font-weight: 700;
+}
+
+.cart-actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    text-align: center;
+}
+
+.success-message {
+    color: #1b5e20;
+    background-color: #e8f5e9;
+    border: 1px solid #a5d6a7;
+    border-radius: 8px;
+    padding: 10px 16px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+}
+
+body.dark-mode .success-message {
+    color: #a5d6a7;
+    background-color: #1d3a22;
+    border-color: #3d6b45;
+}
+
+body.dark-mode a.button-secondary,
+body.dark-mode a.button-secondary:visited {
+    color: #f5f1eb;
+    border-color: #5c5751;
+}
+
+body.vertical-layout .cart-table {
+    font-size: 10pt;
+}
+
+body.vertical-layout .cart-table th,
+body.vertical-layout .cart-table td {
+    padding: 4px 6px;
+}
+
+body.vertical-layout .cart-product img {
+    display: none;
+}
+
+@media (max-width: 600px) {
+    .cart-table {
+        font-size: 10pt;
+    }
+    .cart-table th,
+    .cart-table td {
+        padding: 4px 6px;
+    }
+    .cart-product img {
+        display: none;
+    }
+}
+
+/* forms of the cart page are not boxed like the login form; the small forms stay plain */
+#cart-form,
+.cart-form,
+#cart-section form[id^="remove-"],
+#clear-form {
+    max-width: none;
+    padding: 0;
+    background: none;
+    border: none;
+}
+
+#cart-form {
+    margin: 12px 0;
+}
+
+.cart-form {
+    margin: 8px 0;
+}
+
+#checkout-section form {
+    max-width: none;
+    background: none;
+    border: none;
+    padding: 0;
+    margin: 8px 0 0;
+}
+
+#checkout-section form p {
+    text-align: center;
+}
+
+#cart-form .cart-actions {
+    margin-top: 16px;
+}
+
+.cart-actions button,
+.cart-form button,
+#checkout-section button {
+    width: auto;
+}
+
+.cart-table tfoot th {
+    background-color: var(--sand);
+}
+
+.cart-hint {
+    text-align: center;
+    color: var(--gray-text);
+    font-size: 10.5pt;
+    margin: 12px 0 0;
+}
+
+
+/* Task 4: additional customer features */
+.wishlist-inline { margin: 0.6rem 0; }
+.wishlist-inline button, .search-form button { cursor: pointer; }
+.button-secondary { display: inline-block; padding: 0.55rem 0.85rem; border: 1px solid #777; border-radius: 5px; background: transparent; color: inherit; text-decoration: none; }
+.wishlist-list li { margin: 0.8rem 0; }
+.search-form { display: grid; grid-template-columns: minmax(150px, 1fr) minmax(150px, 2fr); gap: 0.7rem 1rem; max-width: 650px; align-items: center; padding: 1rem; border: 1px solid #ddd; border-radius: 8px; }
+.search-form input, .search-form select { width: 100%; padding: 0.55rem; }
+.search-results { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1rem; }
+@media (max-width: 560px) { .search-form { grid-template-columns: 1fr; } }
+
+
+/* Small confirmation notification for cart and wishlist actions */
+.toast-message {
+    position: fixed;
+    top: 0.85rem;
+    right: 0.85rem;
+    z-index: 1000;
+    width: fit-content;
+    max-width: min(250px, calc(100vw - 2rem));
+    margin: 0;
+    padding: 0.45rem 0.7rem;
+    border-radius: 7px;
+    font-size: 0.82rem;
+    line-height: 1.3;
+    font-weight: 600;
+    box-shadow: 0 4px 14px rgba(0, 0, 0, 0.13);
+    animation: heimora-toast-in 150ms ease-out;
+    transition: opacity 180ms ease, transform 180ms ease;
+}
+.toast-message.toast-hide {
+    opacity: 0;
+    transform: translateY(-5px);
+}
+@keyframes heimora-toast-in {
+    from { opacity: 0; transform: translateY(-8px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 520px) {
+    .toast-message { top: 0.5rem; right: 0.5rem; left: auto; max-width: min(250px, calc(100vw - 1rem)); }
+}
+
+/* Collection-list bulk cart feedback */
+.cart-toast { position:relative; margin:6px 0; padding:5px 9px; border-radius:6px; font-size:0.78rem; line-height:1.25; width:fit-content; max-width:100%; transition:opacity .2s ease; }
+.cart-toast-ok { color:#1b5e20; background:#e8f5e9; border:1px solid #a5d6a7; }
+.cart-toast-error { color:#b71c1c; background:#ffebee; border:1px solid #ef9a9a; }
+.cart-toast-hide { opacity:0; }
+
+/* =========================================================
+   Exercise Sheet 5 - Tasks 2 and 3: orders, admin, discount
+   ========================================================= */
+.order-state { font-weight: 700; color: var(--terracotta); text-align: center; }
+.order-actions { max-width: 420px; }
+.order-actions button[type="submit"] { margin-top: 8px; }
+.admin-tabs { text-align: center; }
+.admin-tabs a { display: inline-block; padding: 4px 10px; }
+.admin-tabs a[aria-current="page"] { font-weight: 700; border-bottom: 3px solid var(--terracotta); }
+button:disabled, button[type="submit"]:disabled:hover {
+    background-color: var(--gray-soft); border-color: var(--gray-soft); color: var(--gray-text); cursor: not-allowed;
+}
+
+
+/* Recently viewed products – responsive homepage product cards */
+.recently-viewed-section {
+    margin: 28px auto;
+    padding: 22px 24px 26px;
+    text-align: left;
+    background: #fbf9f5;
+    border: 1px solid var(--sand);
+    border-radius: 14px;
+}
+.recently-viewed-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+.recently-viewed-heading h3 {
+    margin: 2px 0 0;
+    text-align: left;
+}
+.recently-viewed-eyebrow {
+    margin: 0;
+    color: var(--terracotta);
+    font-size: 9pt;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-align: left;
+}
+.recently-viewed-count {
+    color: var(--gray-text);
+    font-size: 10pt;
+    white-space: nowrap;
+}
+.recently-viewed-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+    gap: 16px;
+}
+.recently-viewed-card {
+    min-width: 0;
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid var(--sand);
+    border-radius: 11px;
+    text-align: left;
+    transition: transform .18s ease, box-shadow .18s ease;
+}
+.recently-viewed-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 7px 18px rgba(42, 41, 39, .09);
+}
+.recently-viewed-image-link {
+    display: block;
+    overflow: hidden;
+    background: #f0ece6;
+}
+.recently-viewed-card img {
+    display: block;
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 0;
+}
+.recently-viewed-card-content {
+    padding: 12px 13px 15px;
+}
+.recently-viewed-card h4 {
+    min-height: 2.4em;
+    margin: 0 0 7px;
+    font-size: 12pt;
+    line-height: 1.2;
+}
+.recently-viewed-card h4 a {
+    color: var(--charcoal);
+    text-decoration: none;
+}
+.recently-viewed-price {
+    margin: 0 0 9px;
+    color: var(--charcoal);
+    font-weight: 700;
+    text-align: left;
+}
+.recently-viewed-link {
+    font-size: 10pt;
+    font-weight: 700;
+    text-decoration: none;
+}
+@media (max-width: 480px) {
+    .recently-viewed-section { padding: 18px 14px 20px; }
+    .recently-viewed-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+    .recently-viewed-card img { height: 115px; }
+    .recently-viewed-card-content { padding: 10px; }
+    .recently-viewed-card h4 { font-size: 11pt; }
+}
+
+.wishlist-inline {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin: 0.6rem auto;
+}
+
+article p:has(> a[href*="product.php"]),
+.product-details-link {
+    text-align: center;
+}
+
+/* =========================================================
+   Sheet 5 (update): both "add" buttons have the same size, different colours
+   cart button = terracotta, collection list button = sage green
+   ========================================================= */
+button.cart-button,
+button.add-button {
+    box-sizing: border-box;
+    width: auto;
+    margin-top: 0;
+    font-family: "DM Sans", Verdana, Geneva, sans-serif;
+    font-size: 11pt;
+    font-weight: 700;
+    line-height: 1.3;
+    padding: 9px 16px;
+    border-width: 1.5px;
+    border-style: solid;
+    border-radius: 6px;
+    color: var(--cream);
+    cursor: pointer;
+}
+
+button.cart-button {
+    background-color: var(--terracotta);
+    border-color: var(--terracotta);
+}
+
+button.cart-button:hover {
+    background-color: var(--terra-dark);
+    border-color: var(--terra-dark);
+}
+
+button.add-button {
+    background-color: #5b6b4f;
+    border-color: #5b6b4f;
+}
+
+button.add-button:hover {
+    background-color: #46543d;
+    border-color: #46543d;
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+/* buttons below the collection list */
+.collection-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+/* temporary "added to cart" message */
+.cart-toast {
+    flex-basis: 100%;
+    margin: 6px 0 0;
+    padding: 6px 12px;
+    border-radius: 8px;
+    font-size: 10.5pt;
+    font-weight: 700;
+    text-align: center;
+    transition: opacity 0.5s ease;
+}
+
+.cart-toast-ok {
+    color: #1b5e20;
+    background-color: #e8f5e9;
+    border: 1px solid #a5d6a7;
+}
+
+.cart-toast-error {
+    color: #c62828;
+    background-color: #ffebee;
+    border: 1px solid #e0b4b4;
+}
+
+.cart-toast-hide {
+    opacity: 0;
+}
+
+body.dark-mode .cart-toast-ok {
+    color: #a5d6a7;
+    background-color: #1d3a22;
+    border-color: #3d6b45;
+}
+
+body.dark-mode .cart-toast-error {
+    color: #ff8a80;
+    background-color: #3a1d1d;
+    border-color: #6b3a3a;
+}
+
+button.cart-button,
+button.add-button {
+    min-width: 13.5em;
+}
